@@ -1,0 +1,64 @@
+:root{
+  --bg:#0d0d10; --bg2:#16161b; --linha:#2a2a33; --texto:#ecebe7; --suave:#a3a1a8;
+  --acento:#d9b46a; --raio:14px;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--texto)}
+body{min-height:100vh;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;display:block}
+.topo{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;
+  padding:12px 18px;background:rgba(13,13,16,.88);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--linha)}
+.topo a{text-decoration:none}
+.marca{font-family:"Georgia",serif;font-size:1.25rem;letter-spacing:.04em}
+.marca b{color:var(--acento);font-weight:normal}
+.topo .espaco{flex:1}
+.topo .link{color:var(--suave);font-size:.95rem}
+.topo .link:hover{color:var(--texto)}
+main{max-width:1080px;margin:0 auto;padding:28px 18px 60px}
+.hero{padding:36px 0 26px;text-align:center}
+.hero h1{font-family:"Georgia",serif;font-weight:normal;font-size:clamp(2rem,6vw,3.4rem);margin:0 0 8px;letter-spacing:.02em}
+.hero p{color:var(--suave);margin:0 auto;max-width:560px}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:26px}
+.card{background:var(--bg2);border:1px solid var(--linha);border-radius:var(--raio);overflow:hidden;
+  text-decoration:none;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--c,var(--acento))}
+.capa{aspect-ratio:2/3;background:#111;position:relative;overflow:hidden}
+.capa img{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover}
+.capa .vazia{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  text-align:center;padding:20px;font-family:"Georgia",serif;font-size:1.6rem;
+  background:radial-gradient(circle at 50% 30%,color-mix(in srgb,var(--c) 30%,transparent),transparent 70%),#0a0a0d;
+  color:var(--c)}
+.card .info{padding:16px 18px 20px}
+.card h2{margin:0 0 4px;font-family:"Georgia",serif;font-weight:normal;font-size:1.35rem}
+.genero{color:var(--c,var(--acento));font-size:.85rem;letter-spacing:.06em;text-transform:uppercase}
+.card p{color:var(--suave);font-size:.95rem;margin:10px 0 0}
+.manga-cab{display:grid;grid-template-columns:minmax(180px,280px) 1fr;gap:28px;align-items:start}
+@media (max-width:680px){.manga-cab{grid-template-columns:1fr}.manga-cab .capa{max-width:260px;margin:0 auto;width:100%}}
+.manga-cab .capa{border-radius:var(--raio);border:1px solid var(--linha)}
+.manga-cab h1{font-family:"Georgia",serif;font-weight:normal;font-size:clamp(1.8rem,5vw,2.8rem);margin:4px 0 10px}
+.manga-cab p{color:var(--suave)}
+.botao{display:inline-block;margin-top:14px;padding:12px 22px;border-radius:999px;background:var(--c,var(--acento));
+  color:#111;text-decoration:none;font-weight:600}
+.botao.off{background:var(--linha);color:var(--suave);pointer-events:none}
+h3{font-family:"Georgia",serif;font-weight:normal;font-size:1.4rem;margin:40px 0 14px}
+.video{border-radius:var(--raio);overflow:hidden;border:1px solid var(--linha);background:#000}
+.video video{width:100%;display:block;aspect-ratio:16/9}
+.caps{list-style:none;padding:0;margin:0;border:1px solid var(--linha);border-radius:var(--raio);overflow:hidden}
+.caps li+li{border-top:1px solid var(--linha)}
+.caps a,.caps span{display:flex;justify-content:space-between;padding:14px 18px;text-decoration:none}
+.caps a:hover{background:var(--bg2)}
+.caps small{color:var(--suave)}
+.caps span{color:var(--suave)}
+/* Leitor */
+.leitor{max-width:860px;margin:0 auto;padding:0 0 40px}
+.leitor img{width:100%;height:auto;margin:0 auto;background:#111;min-height:200px}
+.leitor img+img{margin-top:6px}
+.leitor-topo select{background:var(--bg2);color:var(--texto);border:1px solid var(--linha);border-radius:8px;padding:6px 8px;font:inherit}
+.nav-caps{display:flex;gap:12px;justify-content:center;padding:24px 18px}
+.nav-caps a{padding:12px 20px;border:1px solid var(--linha);border-radius:999px;text-decoration:none}
+.nav-caps a:hover{border-color:var(--c,var(--acento))}
+.aviso{color:var(--suave);text-align:center;padding:60px 18px}
+footer{color:var(--suave);font-size:.85rem;text-align:center;padding:30px 18px;border-top:1px solid var(--linha)}
