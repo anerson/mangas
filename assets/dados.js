@@ -26,7 +26,11 @@ window.MANGAS = [
       "Uma história de gelo, cinza e sal, com deuses antigos, seus filhos e segredos escondidos debaixo da neve.",
     capa: "paginas/forsaken/capa.jpg",
     cor: "#9cc8e8",
-    video: null,
+    video: {
+      titulo: "Trailer",
+      arquivo: "videos/trailer-forsaken.mp4",
+      imagem: "videos/trailer-forsaken.jpg"
+    },
     capitulos: [1, 2, 3, 4, 5, 6, 7, 8].map(function (n) {
       var p = String(n).padStart(2, "0");
       return { numero: n, titulo: "Capítulo " + n, pasta: "paginas/forsaken/cap-" + p, paginas: 0, ext: "jpg" };

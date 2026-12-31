@@ -29,7 +29,7 @@
     var h='<div class="manga-cab" style="--c:'+m.cor+'">'+capa(m)+'<div><div class="genero">'+esc(m.genero)+'</div><h1>'+esc(m.titulo)+'</h1><p>'+esc(m.sinopse)+'</p>'+
       (prim?'<a class="botao" style="--c:'+m.cor+'" href="ler.html?m='+m.id+'&c='+prim.numero+'">Começar a ler</a>':'<span class="botao off">Páginas em breve</span>')+'</div></div>';
     if(m.video){
-      h+='<h3>'+esc(m.video.titulo||'Vídeo')+'</h3><div class="video"><video controls playsinline preload="metadata" src="'+m.video.arquivo+'"></video></div>';
+      h+='<h3>'+esc(m.video.titulo||'Vídeo')+'</h3><div class="video"><video controls playsinline preload="metadata"'+(m.video.imagem?' poster="'+m.video.imagem+'"':'')+' src="'+m.video.arquivo+'"></video></div>';
     }
     h+='<h3>Capítulos</h3><ul class="caps">';
     m.capitulos.forEach(function(c){
