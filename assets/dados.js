@@ -19,17 +19,17 @@ window.MANGAS = [
     ]
   },
   {
-    id: "o-que-o-gelo-guarda",
-    titulo: "O Que o Gelo Guarda",
+    id: "forsaken",
+    titulo: "Forsaken",
     genero: "Fantasia sombria",
     sinopse:
       "Uma história de gelo, cinza e sal, onde deuses antigos e seus filhos guardam segredos debaixo da neve. Fã-mangá inspirado no universo de Forsaken World, feito sem fins lucrativos.",
-    capa: "paginas/o-que-o-gelo-guarda/capa.jpg",
+    capa: "paginas/forsaken/capa.jpg",
     cor: "#9cc8e8",
     video: null,
     capitulos: [1, 2, 3, 4, 5, 6, 7, 8].map(function (n) {
       var p = String(n).padStart(2, "0");
-      return { numero: n, titulo: "Capítulo " + n, pasta: "paginas/o-que-o-gelo-guarda/cap-" + p, paginas: 0, ext: "jpg" };
+      return { numero: n, titulo: "Capítulo " + n, pasta: "paginas/forsaken/cap-" + p, paginas: 0, ext: "jpg" };
     })
   }
 ];
