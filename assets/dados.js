@@ -23,7 +23,7 @@ window.MANGAS = [
     titulo: "Forsaken",
     genero: "Fantasia sombria",
     sinopse:
-      "Uma história de gelo, cinza e sal, onde deuses antigos e seus filhos guardam segredos debaixo da neve. Fã-mangá inspirado no universo de Forsaken World, feito sem fins lucrativos.",
+      "Uma história de gelo, cinza e sal, com deuses antigos, seus filhos e segredos escondidos debaixo da neve.",
     capa: "paginas/forsaken/capa.jpg",
     cor: "#9cc8e8",
     video: null,
