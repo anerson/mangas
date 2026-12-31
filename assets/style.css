@@ -54,7 +54,7 @@ h3{font-family:"Georgia",serif;font-weight:normal;font-size:1.4rem;margin:40px 0
 .caps span{color:var(--suave)}
 /* Leitor */
 .leitor{max-width:860px;margin:0 auto;padding:0 0 40px}
-.leitor img{width:100%;height:auto;margin:0 auto;background:#111;min-height:200px}
+.leitor img{width:100%;height:auto;aspect-ratio:9/16;margin:0 auto;background:#111;min-height:200px}
 .leitor img+img{margin-top:6px}
 .leitor-topo select{background:var(--bg2);color:var(--texto);border:1px solid var(--linha);border-radius:8px;padding:6px 8px;font:inherit}
 .nav-caps{display:flex;gap:12px;justify-content:center;padding:24px 18px}
