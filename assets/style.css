@@ -21,7 +21,7 @@ main{max-width:1080px;margin:0 auto;padding:28px 18px 60px}
 .hero{padding:36px 0 26px;text-align:center}
 .hero h1{font-family:"Georgia",serif;font-weight:normal;font-size:clamp(2rem,6vw,3.4rem);margin:0 0 8px;letter-spacing:.02em}
 .hero p{color:var(--suave);margin:0 auto;max-width:560px}
-.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:26px}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,320px));justify-content:center;gap:22px;margin-top:26px}
 .card{background:var(--bg2);border:1px solid var(--linha);border-radius:var(--raio);overflow:hidden;
   text-decoration:none;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
 .card:hover{transform:translateY(-3px);border-color:var(--c,var(--acento))}
