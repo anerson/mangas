@@ -31,9 +31,16 @@ window.MANGAS = [
       arquivo: "videos/trailer-forsaken.mp4",
       imagem: "videos/trailer-forsaken.jpg"
     },
-    capitulos: [1, 2, 3, 4, 5, 6, 7, 8].map(function (n) {
-      var p = String(n).padStart(2, "0");
-      return { numero: n, titulo: "Capítulo " + n, pasta: "paginas/forsaken/cap-" + p, paginas: 0, ext: "jpg" };
-    })
+    // Livro 1: O Gelo
+    capitulos: [
+      { numero: 1, titulo: "Capítulo 1: Lagoa Branca", pasta: "paginas/forsaken/cap-01", paginas: 20, ext: "jpg" },
+      { numero: 2, titulo: "Capítulo 2: Doze moedas", pasta: "paginas/forsaken/cap-02", paginas: 25, ext: "jpg" },
+      { numero: 3, titulo: "Capítulo 3: Nível um", pasta: "paginas/forsaken/cap-03", paginas: 17, ext: "jpg" },
+      { numero: 4, titulo: "Capítulo 4: Ninguém escolhe gelo", pasta: "paginas/forsaken/cap-04", paginas: 19, ext: "jpg" },
+      { numero: 5, titulo: "Capítulo 5: O baile", pasta: "paginas/forsaken/cap-05", paginas: 21, ext: "jpg" },
+      { numero: 6, titulo: "Capítulo 6: Cada cristal, um buraco", pasta: "paginas/forsaken/cap-06", paginas: 22, ext: "jpg" },
+      { numero: 7, titulo: "Capítulo 7: O ceifador", pasta: "paginas/forsaken/cap-07", paginas: 17, ext: "jpg" },
+      { numero: 8, titulo: "Capítulo 8: Eu consegui", pasta: "paginas/forsaken/cap-08", paginas: 26, ext: "jpg" }
+    ]
   }
 ];
