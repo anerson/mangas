@@ -8,14 +8,14 @@ window.MANGAS = [
     genero: "Fantasia · Drama",
     sinopse:
       "Ravi acorda como peão num tabuleiro de xadrez acima das nuvens, sem lembrar quem é. O trono da Rainha está vazio, e ninguém diz por quê. Cada casa que ele avança devolve uma lembrança, mas escurece quem o protege.",
-    capa: "paginas/casa-vazia/cap-01/001.jpg",
+    capa: "paginas/casa-vazia/capa.jpg",
     cor: "#d9b46a",
     video: {
       titulo: "Trailer",
       arquivo: "https://d8j0ntlcm91z4.cloudfront.net/user_3JSHiv4S2HAnIW5YvCClZbJvJTu/hf_20261229_181833_043b2e55-79e1-4b09-81f1-5d1e2ac4aa2e.mp4"
     },
     capitulos: [
-      { numero: 1, titulo: "Capítulo único", pasta: "paginas/casa-vazia/cap-01", paginas: 12, ext: "jpg" }
+      { numero: 1, titulo: "Capítulo único", pasta: "paginas/casa-vazia/cap-01", paginas: 14, ext: "jpg", comCapa: true }
     ]
   },
   {

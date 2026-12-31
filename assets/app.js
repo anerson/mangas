@@ -52,6 +52,7 @@
     sel.onchange=function(){location.href='ler.html?m='+m.id+'&c='+sel.value;};
     if(!cap.paginas){raiz.innerHTML='<p class="aviso">As páginas deste capítulo chegam em breve.</p>';return;}
     var h='<div class="leitor">';
+    if(cap.comCapa) h+='<img src="'+m.capa+'" alt="Capa" loading="eager" decoding="async">';
     for(var i=1;i<=cap.paginas;i++){
       h+='<img src="'+cap.pasta+'/'+nomePag(i)+'.'+(cap.ext||'jpg')+'" alt="Página '+i+'" loading="'+(i<3?'eager':'lazy')+'" decoding="async">';
     }
