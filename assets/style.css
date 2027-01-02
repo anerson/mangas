@@ -50,8 +50,16 @@ h3{font-family:"Georgia",serif;font-weight:normal;font-size:1.4rem;margin:40px 0
 .caps li+li{border-top:1px solid var(--linha)}
 .caps a,.caps span{display:flex;justify-content:space-between;padding:14px 18px;text-decoration:none}
 .caps a:hover{background:var(--bg2)}
-.caps small{color:var(--suave)}
+.caps a,.caps span{gap:14px}
+.caps small{color:var(--suave);white-space:nowrap}
 .caps span{color:var(--suave)}
+.selo{display:inline-block;padding:3px 11px;border-radius:999px;background:var(--c,var(--acento));color:#111;font-size:.82rem;font-weight:600}
+.botao.vazado{background:transparent;color:var(--c,var(--acento));box-shadow:inset 0 0 0 1.5px var(--c,var(--acento))}
+.livro{margin-top:44px}
+.livro-cab{display:flex;gap:20px;align-items:center;margin-bottom:16px}
+.livro-cab img{width:112px;aspect-ratio:9/16;object-fit:cover;border-radius:10px;border:1px solid var(--linha);flex:none}
+.livro-cab h2{font-family:"Georgia",serif;font-weight:normal;font-size:clamp(1.35rem,4.5vw,1.9rem);line-height:1.25;margin:6px 0 2px}
+.livro-cab p{color:var(--suave);margin:0}
 /* Leitor */
 .leitor{max-width:860px;margin:0 auto;padding:0 0 40px}
 .leitor img{width:100%;height:auto;aspect-ratio:9/16;margin:0 auto;background:#111;min-height:200px}
@@ -60,5 +68,8 @@ h3{font-family:"Georgia",serif;font-weight:normal;font-size:1.4rem;margin:40px 0
 .nav-caps{display:flex;gap:12px;justify-content:center;padding:24px 18px}
 .nav-caps a{padding:12px 20px;border:1px solid var(--linha);border-radius:999px;text-decoration:none}
 .nav-caps a:hover{border-color:var(--c,var(--acento))}
+.nav-caps .prox-livro{background:var(--c,var(--acento));border-color:transparent;color:#111;font-weight:600}
+.nav-caps{flex-wrap:wrap}
+.leitor-topo select{max-width:55vw}
 .aviso{color:var(--suave);text-align:center;padding:60px 18px}
 footer{color:var(--suave);font-size:.85rem;text-align:center;padding:30px 18px;border-top:1px solid var(--linha)}

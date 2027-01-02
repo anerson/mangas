@@ -31,6 +31,12 @@ window.MANGAS = [
       arquivo: "videos/trailer-forsaken.mp4",
       imagem: "videos/trailer-forsaken.jpg"
     },
+    // Livros: "de" e "ate" são o primeiro e o último capítulo.
+    // "novo: true" coloca o aviso de lançamento; deixe só no livro mais recente.
+    livros: [
+      { numero: 1, titulo: "O Gelo", de: 1, ate: 8, capa: "paginas/forsaken/capa.jpg" },
+      { numero: 2, titulo: "A Mão Aberta", de: 9, ate: 16, capa: "paginas/forsaken/cap-09/001.jpg", novo: true }
+    ],
     // Livro 1: O Gelo
     capitulos: [
       { numero: 1, titulo: "Capítulo 1: Lagoa Branca", pasta: "paginas/forsaken/cap-01", paginas: 20, ext: "jpg" },
