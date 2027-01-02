@@ -40,7 +40,16 @@ window.MANGAS = [
       { numero: 5, titulo: "Capítulo 5: O baile", pasta: "paginas/forsaken/cap-05", paginas: 21, ext: "jpg" },
       { numero: 6, titulo: "Capítulo 6: Cada cristal, um buraco", pasta: "paginas/forsaken/cap-06", paginas: 22, ext: "jpg" },
       { numero: 7, titulo: "Capítulo 7: O ceifador", pasta: "paginas/forsaken/cap-07", paginas: 17, ext: "jpg" },
-      { numero: 8, titulo: "Capítulo 8: Eu consegui", pasta: "paginas/forsaken/cap-08", paginas: 26, ext: "jpg" }
+      { numero: 8, titulo: "Capítulo 8: Eu consegui", pasta: "paginas/forsaken/cap-08", paginas: 26, ext: "jpg" },
+      // Livro 2: A Mão Aberta
+      { numero: 9, titulo: "Capítulo 9: A Costurada", pasta: "paginas/forsaken/cap-09", paginas: 24, ext: "jpg" },
+      { numero: 10, titulo: "Capítulo 10: Nair", pasta: "paginas/forsaken/cap-10", paginas: 17, ext: "jpg" },
+      { numero: 11, titulo: "Capítulo 11: Seis contra seis", pasta: "paginas/forsaken/cap-11", paginas: 17, ext: "jpg" },
+      { numero: 12, titulo: "Capítulo 12: A cidade do ceifador", pasta: "paginas/forsaken/cap-12", paginas: 17, ext: "jpg" },
+      { numero: 13, titulo: "Capítulo 13: O peso", pasta: "paginas/forsaken/cap-13", paginas: 16, ext: "jpg" },
+      { numero: 14, titulo: "Capítulo 14: Vai, amigo", pasta: "paginas/forsaken/cap-14", paginas: 21, ext: "jpg" },
+      { numero: 15, titulo: "Capítulo 15: A linha", pasta: "paginas/forsaken/cap-15", paginas: 26, ext: "jpg" },
+      { numero: 16, titulo: "Capítulo 16: Fica", pasta: "paginas/forsaken/cap-16", paginas: 22, ext: "jpg" }
     ]
   }
 ];
